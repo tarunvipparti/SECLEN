@@ -1,0 +1,8 @@
+{
+  "name": "SecLens",
+  "description": "Role-based cybersecurity and ethical hacking learning platform with multi-perspective explanations and interactive narrated video briefings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
